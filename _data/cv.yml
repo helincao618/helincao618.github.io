@@ -17,6 +17,16 @@
       description:
         - Contributing to NeuraGym and NeuraVerse
 
+- title: Honors & Awards
+  type: time_table
+  contents:
+    - title: World Champion, RoboCup@Home Open Platform League
+      institution: RoboCup 2024, Eindhoven, Netherlands (1st of 17 teams, Team NimbRo@Home)
+      year: 07.2024
+    - title: 4th Place, RoboCup@Home Open Platform League
+      institution: RoboCup 2023, Bordeaux, France (15 teams, Team NimbRo@Home)
+      year: 07.2023
+
 - title: Education
   type: time_table
   contents:
@@ -55,8 +65,8 @@
         - Mentored by Dr. Norman Müller
         - Creating baselines for further research of Semantic Scene Completion in Urban Scene
 
-    - title: Robotics Developer
-      institution: BMW Group, Munich
+    - title: Robotics Engineer
+      institution: BMW Group (via AI Digi+ Solutions GmbH), Munich
       year: 11.2020 - 04.2021
       description:
         - Mentored by Prof. Dr. Vahid Salehi
