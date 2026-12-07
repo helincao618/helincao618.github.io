@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our team NimbRo@Home won the RoboCup@Home Open Platform League (OPL) competitions of RoboCup2024 in Eindhoven, NL.
+Our team NimbRo@Home won the RoboCup@Home Open Platform League (OPL) at RoboCup 2024 in Eindhoven, the Netherlands.

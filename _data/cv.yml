@@ -8,6 +8,15 @@
     - name: Email
       value: helin.henry.cao@gmail.com
 
+- title: Work Experience
+  type: time_table
+  contents:
+    - title: Robot Perception Expert
+      institution: Neura Robotics
+      year: 04.2026 - Present
+      description:
+        - Contributing to NeuraGym and NeuraVerse
+
 - title: Education
   type: time_table
   contents:
@@ -27,7 +36,7 @@
         - title: Electrical and Computer Engineering
           contents:
             - GPA 1.5/1.0 (Top 20%, low is good)
-            - Thesis: Semantic Scene Completion for RGB-D Scans
+            - "Thesis: Semantic Scene Completion for RGB-D Scans"
     - title: Bachelor of Engineering
       institution: Nanjing University of Aeronautics and Astronautics (NUAA), Nanjing, China
       year: 2014 - 2018
@@ -54,7 +63,7 @@
         - Developing navigation and mapping module for AICab robot
         - Developing BLDC Motor test platform
 
-- title: Review Services
+- title: Academic Service
   type: time_table
   contents:
     - title: Reviewer

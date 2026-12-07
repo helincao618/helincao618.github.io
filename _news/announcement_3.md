@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-Our team NimbRo@Home reached the 4th place in the RoboCup@Home Open Platform League (OPL) competitions of RoboCup2023 in Bordeaux, FR.
+Our team NimbRo@Home reached 4th place in the RoboCup@Home Open Platform League (OPL) at RoboCup 2023 in Bordeaux, France.

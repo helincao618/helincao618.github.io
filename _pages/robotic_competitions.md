@@ -1,17 +1,17 @@
 ---
 layout: page
 permalink: /robotic_competitions/
-title: Robotic Competitions
-order: 3
+title: Competitions & Talks
+nav_order: 3
 description:
 nav: true
 ---
 
-[NimbRo](https://www.ais.uni-bonn.de/nimbro/) is a robotic team in the AIS group; we take part in international robotic competitions regularly. [NimbRo@Home](https://www.ais.uni-bonn.de/nimbro/@Home/) is a branch of NimbRo that especially focuses on the Service Robot and Embodied AI. This page contains the list of competitions we participated in as a member of NimbRo@Home.<br><br>
+[NimbRo](https://www.ais.uni-bonn.de/nimbro/) is the robot competition team of the Autonomous Intelligent Systems group at the University of Bonn, which regularly takes part in international robotics competitions. [NimbRo@Home](https://www.ais.uni-bonn.de/nimbro/@Home/) is the branch of NimbRo that focuses on service robots and embodied AI. Below are the competitions I took part in as a member of NimbRo@Home, followed by selected talks.<br><br>
 
 ## RoboCup 2023 Bordeaux
 
-Our team NimbRo@Home reached the 4th place in the RoboCup@Home Open Platform League (OPL) competitions of RoboCup2023 in Bordeaux, FR.
+Our team NimbRo@Home reached 4th place in the RoboCup@Home Open Platform League (OPL) at RoboCup 2023 in Bordeaux, France.
 
 <small>07/2023</small>
 
@@ -23,7 +23,7 @@ Our team NimbRo@Home reached the 4th place in the RoboCup@Home Open Platform Lea
 
 ## RoboCup 2024 Eindhoven
 
-Our team NimbRo@Home won the RoboCup@Home Open Platform League (OPL) competitions of RoboCup2024 in Eindhoven, NL.
+Our team NimbRo@Home won the RoboCup@Home Open Platform League (OPL) at RoboCup 2024 in Eindhoven, the Netherlands.
 
 <small>07/2024</small>
 
@@ -33,7 +33,7 @@ Our team NimbRo@Home won the RoboCup@Home Open Platform League (OPL) competition
 
 <hr style="border: 0; border-top: 1px solid #ccc; margin: 20px 0;"><br><br>
 
-## Other talks
+## Talks
 
 <div class="card mt-3">
   <div class="p-3" style="padding-left: 50px; margin-top: 10px;">
