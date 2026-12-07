@@ -1,0 +1,190 @@
+% Curriculum vitae of Helin Cao. Compiled PDF is served at assets/pdf/helincao.pdf.
+% Build: latexmk -pdf helincao.tex  (pdfLaTeX; also compiles on Overleaf)
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[default]{sourcesanspro}
+\usepackage[a4paper,top=1.5cm,bottom=1.5cm,left=1.7cm,right=1.7cm]{geometry}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{accent}{RGB}{24,78,119}
+\definecolor{muted}{RGB}{95,99,104}
+
+\hypersetup{
+  pdftitle={Helin Cao - Curriculum Vitae},
+  pdfauthor={Helin Cao},
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\titleformat{\section}
+  {\large\bfseries\color{accent}}
+  {}{0pt}{}
+  [\vspace{-0.6ex}{\color{accent}\titlerule[0.8pt]}]
+\titlespacing*{\section}{0pt}{2.2ex}{1.2ex}
+
+\setlist[itemize]{leftmargin=1.1em, itemsep=0.15ex, topsep=0.3ex, parsep=0pt,
+  label={\color{accent}\textbullet}}
+
+% \entry{organisation}{dates}{role}{location}
+\newcommand{\entry}[4]{%
+  \begin{tabularx}{\linewidth}{@{}X r@{}}
+    \textbf{#1} & {\color{muted}#2} \\
+    \textit{#3} & {\color{muted}\small #4} \\
+  \end{tabularx}\par\vspace{-0.4ex}%
+}
+
+% \pub{title}{authors}{venue}
+\newcommand{\pub}[3]{\item \textbf{#1}\\ #2 \quad {\color{muted}#3}}
+
+\newcommand{\me}{\underline{Helin Cao}}
+
+\begin{document}
+
+% ----------------------------------------------------------------- header
+\begin{center}
+  {\fontsize{24}{28}\selectfont\bfseries Helin (Henry) Cao}\\[0.8ex]
+  {\large\color{accent} Robot Perception Expert \textperiodcentered{} Simulation for Embodied AI}\\[1.2ex]
+  \small
+  \href{mailto:helin.henry.cao@gmail.com}{\faEnvelope\ helin.henry.cao@gmail.com}
+  \quad
+  \href{https://helincao618.github.io}{\faGlobe\ helincao618.github.io}
+  \quad
+  \href{https://www.linkedin.com/in/helin-cao-420b79188}{\faLinkedin\ LinkedIn}
+  \quad
+  \href{https://scholar.google.com/citations?user=fj5axJEAAAAJ}{\faGraduationCap\ Google Scholar}
+  \quad
+  \href{https://github.com/helincao618}{\faGithub\ GitHub}
+\end{center}
+
+% ----------------------------------------------------------------- summary
+\section{Profile}
+Robot perception researcher working at the intersection of 3D vision and simulation for embodied AI.
+At Neura Robotics, I build real-to-sim pipelines that turn real-world objects into simulation-ready
+assets and contribute to the simulation stack used to train and evaluate robot foundation models.
+My Ph.D.\ research on 3D semantic scene completion and occupancy prediction is published at ICRA, IROS,
+and SMC. Core perception member of team NimbRo@Home, RoboCup@Home Open Platform League World Champion 2024.
+
+% ----------------------------------------------------------------- experience
+\section{Experience}
+\entry{Neura Robotics}{04/2026 -- Present}{Robot Perception Expert}{Germany}
+\begin{itemize}
+  \item Built a multi-view real-to-sim reconstruction pipeline (images $\rightarrow$ textured 3D assets) and
+        shipped it as a GPU-resident microservice used by several downstream teams.
+  \item Developed the bridge from reconstructed meshes to simulation-ready OpenUSD assets for NVIDIA Isaac Sim,
+        covering geometry processing, collision, physical properties, and semantics.
+  \item Work on articulated objects: inferring and generating kinematic structure (parts, joints, motion limits)
+        so that doors, drawers, and knobs can be operated in simulation.
+  \item Contribute to the real-to-sim-to-real loop of NeuraGym and NeuraVerse: asset libraries with systematic
+        object variations, benchmark scenes with staged success criteria, teleoperated humanoid demonstrations,
+        closed-loop policy evaluation in simulation, and quantification of the sim-to-real gap.
+\end{itemize}
+
+\vspace{0.8ex}
+\entry{Valeo}{06/2022 -- 09/2022}{Research Collaboration, mentored by Dr.\ Norman M\"uller}{Remote, Germany}
+\begin{itemize}
+  \item Built a city-scale semantic occupancy map from the SemanticKITTI dataset.
+  \item Evaluated state-of-the-art semantic scene completion baselines under complex urban conditions and
+        contributed experimental insights to Valeo's autonomous driving research collaboration.
+\end{itemize}
+
+\vspace{0.8ex}
+\entry{AI Digi+ Solutions GmbH}{11/2020 -- 04/2021}{Robotics Engineer Intern, mentored by Prof.\ Dr.\ Vahid Salehi}{Munich, Germany}
+\begin{itemize}
+  \item Developed the autonomous mobile robot prototype AICab2 (navigation and system integration), delivered to
+        the BMW Group Research \& Innovation Centre (FIZ) for proof-of-concept validation.
+  \item Integrated Mecanum wheels, RPLIDAR, Arduino, and Jetson Nano; deployed the ROS navigation stack and
+        Cartographer SLAM.
+\end{itemize}
+
+% ----------------------------------------------------------------- education
+\section{Education}
+\entry{University of Bonn}{10/2022 -- Present}{Ph.D.\ candidate, Center for Robotics \& Lamarr Institute}{Bonn, Germany}
+\begin{itemize}
+  \item Focus: Towards Spatial Intelligence: 3D Semantic Occupancy Prediction with Vision and LiDAR.
+  \item Advisor: Prof.\ Dr.\ Sven Behnke, Autonomous Intelligent Systems group.
+\end{itemize}
+
+\vspace{0.8ex}
+\entry{Technical University of Munich}{10/2018 -- 05/2022}{M.Sc.\ Electrical and Computer Engineering, with distinction}{Munich, Germany}
+\begin{itemize}
+  \item Thesis: 3D Semantic Scene Completion for RGB-D Scans.
+  \item Advisors: Prof.\ Dr.\ Matthias Nie\ss{}ner and Prof.\ Dr.-Ing.\ Eckehard Steinbach.
+\end{itemize}
+
+\vspace{0.8ex}
+\entry{Nanjing University of Aeronautics and Astronautics}{2014 -- 2018}{B.Eng.\ Electrical Engineering and Automation}{Nanjing, China}
+
+% ----------------------------------------------------------------- publications
+\section{Publications}
+\begin{enumerate}[leftmargin=1.6em, itemsep=0.6ex, topsep=0.3ex, label={[\arabic*]}]
+  \pub{SWA-SOP: Spatially-aware Window Attention for Semantic Occupancy Prediction in Autonomous Driving}
+      {\me, Rafael Materla, Sven Behnke}{IEEE SMC 2025}
+  \pub{OC-SOP: Enhancing Vision-Based 3D Semantic Occupancy Prediction by Object-Centric Awareness}
+      {\me, Sven Behnke}{IEEE SMC 2025}
+  \pub{DiffSSC: Semantic LiDAR Scan Completion using Denoising Diffusion Probabilistic Models}
+      {\me, Sven Behnke}{IEEE/RSJ IROS 2025}
+  \pub{SLCF-Net: Sequential LiDAR-Camera Fusion for Semantic Scene Completion using a 3D Recurrent U-Net}
+      {\me, Sven Behnke}{IEEE ICRA 2024}
+\end{enumerate}
+
+% ----------------------------------------------------------------- competitions
+\section{Robotics Competitions \textmd{\normalsize\color{muted}(Team NimbRo@Home, University of Bonn)}}
+\entry{RoboCup@Home 2024, Eindhoven, Netherlands}{07/2024}{Open Platform League}{\textbf{Champion} among 17 teams}
+\begin{itemize}
+  \item Extended the perception stack with open-vocabulary instance segmentation (Grounding DINO + NanoSAM) to
+        recognize arbitrary user-specified objects in GPSR tasks.
+  \item Worked with the speech team on GPT-based task planning that translates natural-language instructions into
+        robot commands (GPSR/EGPSR).
+\end{itemize}
+
+\vspace{0.8ex}
+\entry{RoboCup@Home 2023, Bordeaux, France}{07/2023}{Open Platform League; led R\&D of the object perception stack}{4th place among 15 teams}
+\begin{itemize}
+  \item Selected Mask DINO for fine-grained instance segmentation, pre-trained on COCO and fine-tuned on real-world
+        data, enabling precise point cloud extraction for manipulation.
+  \item Built an end-to-end pipeline (data collection, augmentation, annotation, fine-tuning, deployment) that
+        delivered task-specific models within hours during the competition.
+  \item Contributed to manipulation tasks (Serving Breakfast, Cleaning the Table, Storing Groceries) and to system
+        integration, including the ROS~2 migration.
+\end{itemize}
+
+% ----------------------------------------------------------------- talks
+\section{Talks}
+\begin{tabularx}{\linewidth}{@{}X r@{}}
+  OC-SOP, General Meeting of the Robotics Institute Germany (RIG) & {\color{muted}09/2025} \\
+  SLCF-Net, All Hands Meeting of the German AI Community & {\color{muted}10/2024} \\
+  DiffSSC, AI24 by the Lamarr Institute & {\color{muted}09/2024} \\
+\end{tabularx}
+
+% ----------------------------------------------------------------- service
+\section{Academic Service}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+  \textbf{Reviewer} & IEEE ICRA, IEEE/RSJ IROS, IEEE RA-L, IJCAI, ECMR \\
+  \textbf{Session chair} & IEEE SMC \\
+\end{tabularx}
+
+% ----------------------------------------------------------------- skills
+\section{Skills}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+  \textbf{Programming} & Python, C/C++, Shell, \LaTeX \\
+  \textbf{ML \& vision} & PyTorch, OpenCV, 3D reconstruction, segmentation foundation models (SAM, Grounding DINO, Mask DINO) \\
+  \textbf{Simulation \& robotics} & NVIDIA Isaac Sim / Isaac Lab, OpenUSD, ROS / ROS~2, Blender \\
+  \textbf{Infrastructure} & Docker, FastAPI, Slurm, Git \\
+  \textbf{Hardware} & PAL TIAGo++, Jetson Orin Nano, Velodyne LiDAR, Intel RealSense RGB-D \\
+  \textbf{Languages} & Chinese (native), English (C1), German (B2) \\
+\end{tabularx}
+
+\vfill
+\begin{center}\footnotesize\color{muted} Last updated: \today\end{center}
+
+\end{document}
