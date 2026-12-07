@@ -6,7 +6,7 @@ title: Helin Cao # the website title (if blank, full name will be used instead)
 first_name: Helin
 middle_name: # optional middle name; leave blank when unused
 last_name: Cao
-email: tumcaohelin@gmail.com
+email: helin.henry.cao@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
 footer_text: >
@@ -105,7 +105,7 @@ zotero_username: # your zotero username
 wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.png if saved to assets/img/wechat-qr.png)
 
 contact_note: >
-  Fell free to reach me via Email :)
+  Feel free to reach me via Email :)
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification

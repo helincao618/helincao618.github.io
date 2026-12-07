@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I finished my master thesis adviced by [Prof. Matthias Niessner](https://niessnerlab.org/members/matthias_niessner/profile.html) and get my master's degree with distinction from Technical University of Munich!
+I finished my master's thesis advised by [Prof. Matthias Niessner](https://niessnerlab.org/members/matthias_niessner/profile.html) and got my master's degree with distinction from Technical University of Munich!

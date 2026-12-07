@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I started as a Robot Perception Expert at [Neura Robotics](https://neura-robotics.com/), contributing to [NeuraGym](https://neura-robotics.com/neuraverse/) and [Neuraverse](https://neuraverse.com/).
+I started as a Robot Perception Expert at [Neura Robotics](https://neura-robotics.com/), contributing to [NeuraGym](https://neura-robotics.com/neuragym/) and [NeuraVerse](https://neuraverse.com/).

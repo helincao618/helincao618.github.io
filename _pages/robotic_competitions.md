@@ -7,7 +7,7 @@ description:
 nav: true
 ---
 
-[NimbRo](https://www.ais.uni-bonn.de/nimbro/) is a robotic team in our research group, we take part in international robotic competitions regularly. [NimbRo@Home](https://www.ais.uni-bonn.de/nimbro/@Home/) is a brunch of NimbRo that especially focuses on the Service Robot and Embodied AI. This page contains the list of competitions we participated in as a member of NimbRo@Home.<br><br>
+[NimbRo](https://www.ais.uni-bonn.de/nimbro/) is a robotic team in the AIS group; we take part in international robotic competitions regularly. [NimbRo@Home](https://www.ais.uni-bonn.de/nimbro/@Home/) is a branch of NimbRo that especially focuses on the Service Robot and Embodied AI. This page contains the list of competitions we participated in as a member of NimbRo@Home.<br><br>
 
 ## RoboCup 2023 Bordeaux
 
@@ -66,7 +66,7 @@ Our team NimbRo@Home won the RoboCup@Home Open Platform League (OPL) competition
     </div>
     <div class="row">
       <div class="col-sm-9">
-        <h6 class="card-title font-italic">All Hands Meeting of the German AI Community | 07-08. Oct. 2024</h6>
+        <h6 class="card-title font-italic">All Hands Meeting of the German AI Community | 07.-08. Oct. 2024</h6>
       </div>
     </div>
   </div>

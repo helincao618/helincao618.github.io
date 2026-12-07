@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-I start my Ph.D study at [Bonn AIS](https://www.ais.uni-bonn.de/) group today! :smile:
+I started my Ph.D. study at the [Bonn AIS](https://www.ais.uni-bonn.de/) group today! :smile:

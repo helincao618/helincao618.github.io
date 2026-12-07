@@ -3,8 +3,6 @@
   contents:
     - name: Full Name
       value: Helin Cao (曹贺淋)
-    - name: Date of Birth
-      value: 18th June 1996
     - name: Languages
       value: Chinese (native), English (C1), German (B2)
     - name: Email
@@ -23,13 +21,13 @@
             - Categorical, instance, open-world semantics representation
             - 3D Perception for Robot Manipulation and Navigation
     - title: Master of Science
-      institution: Technical Univeristy of Munich (TUM), Munich, Germany
+      institution: Technical University of Munich (TUM), Munich, Germany
       year: 2018 - 2022
       description:
         - title: Electrical and Computer Engineering
           contents:
             - GPA 1.5/1.0 (Top 20%, low is good)
-            - Thesis:Semantic Scene Completion for RGB-D Scans
+            - Thesis: Semantic Scene Completion for RGB-D Scans
     - title: Bachelor of Engineering
       institution: Nanjing University of Aeronautics and Astronautics (NUAA), Nanjing, China
       year: 2014 - 2018
@@ -70,8 +68,8 @@
   type: map
   contents:
     - name: Programming
-      value: Python, C/C++, Shell, LATEX
+      value: Python, C/C++, Shell, LaTeX
     - name: Tools
       value: PyTorch, ROS, Matlab/Simulink, Slurm, Container, OpenCV, Blender, Git
     - name: Hardware
-      value:  PAL Robot Tiago++, Jetson Orin Nano, Velodyne LiDAR, Realsense RGB-D camera
+      value: PAL Robot Tiago++, Jetson Orin Nano, Velodyne LiDAR, RealSense RGB-D camera
